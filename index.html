@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Continentals Roleplay</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#0f1620;
+      --accent:#c77cff;
+      --muted:#9aa6b2;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#061018 0%,#0b0f14 100%);color:#e6eef6;line-height:1.45}
+    .wrap{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#3b82f6,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:800}
+    .logo h1{margin:0;font-size:20px}
+    .tag{color:var(--muted);font-size:13px}
+
+    /* Nav */
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover{background:var(--glass);color:#fff}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:26px;align-items:start}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .hero .intro h2{margin:0 0 8px 0;font-size:28px}
+    .hero .intro p{color:var(--muted);margin:0 0 14px}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{background:linear-gradient(90deg,#6b46c1,#2b8bf4);padding:10px 14px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+    .feat{display:flex;gap:12px;align-items:flex-start}
+    .feat .dot{width:10px;height:10px;border-radius:3px;background:var(--accent);margin-top:6px}
+    .feat h4{margin:0;font-size:15px}
+    .feat p{margin:4px 0 0 0;color:var(--muted);font-size:14px}
+
+    /* How to join */
+    .join{display:flex;flex-direction:column;gap:8px}
+    .meta{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;color:var(--muted)}
+
+    /* Rules */
+    .rules ul{padding-left:18px}
+
+    /* Staff */
+    .staff{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#1f6feb,#9b5cff);display:flex;align-items:center;justify-content:center;font-weight:800}
+
+    footer{margin-top:30px;padding:20px 0;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">TC</div>
+        <div>
+          <h1>The Continentals Roleplay</h1>
+          <div class="tag">Server RP ambientato negli USA — Owner & Dev: Lord</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#rules">Regole</a>
+        <a href="#join">Entra</a>
+        <a href="#staff">Staff</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero" aria-label="home">
+        <div class="card intro">
+          <h2>Benvenuto a The Continentals RP</h2>
+          <p>Una città dove il potere è regolato da un codice antico: rispetto, onore e conseguenze. Scegli la tua strada, ma ricorda — qui ogni azione ha un prezzo.</p>
+
+          <div class="features card" style="margin-top:12px;grid-template-columns:1fr">
+            <div>
+              <h3 style="margin:0 0 8px 0">Background</h3>
+              <p style="color:var(--muted);margin:0">In una metropoli americana dominata da organizzazioni segrete e regole non scritte (il <strong>Codice Continentale</strong>), giocatori, gang, forze dell'ordine e broker si contendono il controllo. La lore trae ispirazione da atmosfere cinematografiche in stile action/thriller, ma è totalmente originale.</p>
+            </div>
+          </div>
+
+          <div class="cta">
+            <a class="btn" href="#join">Entra nel Server</a>
+            <a class="btn secondary" href="#features">Scopri le Features</a>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">Informazioni rapide</h3>
+          <div class="meta">
+            <!-- EDITA QUI: inserisci l'IP del server e il link Discord -->
+            <p><strong>IP Server:</strong> <span id="ip">123.45.67.89:30120</span></p>
+            <p><strong>Discord:</strong> <a id="discordLink" href="https://discord.gg/tuolink" target="_blank">discord.gg/tuolink</a></p>
+            <p><strong>Whitelist:</strong> 30 job whitelist + lavori non-whitelist</p>
+            <p><strong>Regione:</strong> Ambientato negli Stati Uniti</p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features" class="card" style="margin-top:18px">
+        <h3>Features principali</h3>
+        <div class="features" style="margin-top:12px">
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>Job personalizzati</h4>
+              <p>30 job whitelist + numerosi lavori non-whitelist con progressione e ruoli dedicati.</p>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>Mappe escrow dinamiche</h4>
+              <p>Mappe e aggiornamenti che modificano la città con nuovi quartieri, punti di interesse e contenuti stagionali.</p>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>Veicoli realistici</h4>
+              <p>Mezzi ispirati al mondo reale, senza loghi e conformi alle policy FiveM.</p>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>Sistema rapine</h4>
+              <p>7 tipologie di rapine personalizzate, ciascuna con meccaniche uniche e rischio/ricompensa differenziati.</p>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>Lib OX e telefono D-Phone</h4>
+              <p>Integra la libreria OX e un sistema telefonico D-Phone per interazioni avanzate e job-sys.</p>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="dot"></div>
+            <div>
+              <h4>HUD ed economia realistica</h4>
+              <p>HUD personalizzato e bilanciamento economico per un'esperienza RP credibile.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="rules" class="card" style="margin-top:18px">
+        <h3>Regole principali</h3>
+        <div class="rules">
+          <ul>
+            <li>Rispetto reciproco tra giocatori.</li>
+            <li>Roleplay serio: evita trolling, meta-gaming e power-gaming.</li>
+            <li>Vietati cheat, exploit e comportamenti illegali.</li>
+            <li>Segui le istruzioni dello staff e le norme del Codice Continentale.</li>
+            <li>Per le rapine e le attività criminali: pianifica e comunica in RP con cautela.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="join" class="card" style="margin-top:18px">
+        <h3>Come entrare</h3>
+        <div class="join">
+          <p class="meta">Per entrare usa l'IP sopra. Per accesso a job whitelist e informazioni su candidature e procedure, unisciti al nostro Discord.</p>
+          <p class="meta">Se vuoi, posso preparare: una pagina di application per la whitelist, template per i post del forum Cfx.re e immagini promozionali per i social.</p>
+        </div>
+      </section>
+
+      <section id="staff" class="card" style="margin-top:18px">
+        <h3>Staff principale</h3>
+        <div class="staff" style="margin-top:10px">
+          <div class="avatar">L</div>
+          <div>
+            <strong>Lord</strong>
+            <div style="color:var(--muted)">Owner & Developer — Lead Designer</div>
+            <div style="margin-top:6px;color:var(--muted);font-size:13px">Per contatti diretti: usa il canale staff su Discord</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> The Continentals Roleplay — Tutti i diritti riservati
+    </footer>
+  </div>
+
+  <script>
+    // Small script to fill the year and allow easy edits
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // If you want to replace placeholders from URL query parameters (optional)
+    const params = new URLSearchParams(location.search);
+    if(params.get('ip')) document.getElementById('ip').innerText = params.get('ip');
+    if(params.get('d')){
+      const d = params.get('d');
+      document.getElementById('discordLink').href = d;
+      document.getElementById('discordLink').innerText = d.replace(/^https?:\/\//,'');
+    }
+  </script>
+</body>
+</html>
